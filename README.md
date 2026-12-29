@@ -67,8 +67,13 @@ site demo [here](https://micahkepe.com/radion/).
 ## Installation
 
 > [!IMPORTANT]
-> **Requires Zola >= 0.23.** For older Zola versions (0.20–0.21), use
-> [v1.0.0](https://github.com/micahkepe/radion/releases/tag/v1.0.0).
+> **Requires Zola >= 0.23.** For older Zola versions, pin the matching release:
+>
+> | radion                                                            | Zola      |
+> | ----------------------------------------------------------------- | --------- |
+> | [v3.0.0](https://github.com/micahkepe/radion/releases/tag/v3.0.0) | >= 0.23   |
+> | [v2.0.0](https://github.com/micahkepe/radion/releases/tag/v2.0.0) | 0.22      |
+> | [v1.0.0](https://github.com/micahkepe/radion/releases/tag/v1.0.0) | 0.20–0.21 |
 
 First download this theme to your `themes` directory:
 
